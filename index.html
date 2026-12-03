@@ -1,7 +1,30 @@
 <!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projects by burgeeeer</title></head>
-<body><main><h1>Projects by burgeeeer</h1><ul>
-<li><a href="/chess-review/">Chess Review</a></li>
-<li><a href="/Hearts-of-iron-IV-mod-generator/">Hearts of Iron IV Mod Generator</a></li>
-</ul></main></body></html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>burgeeeer — проекты</title>
+<meta name="description" content="Проекты Eldar на GitHub Pages">
+<style>
+:root{color-scheme:dark;--bg:#101311;--panel:#171c18;--line:#29332b;--text:#edf2ed;--muted:#9ba79d;--accent:#a8e6a1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(760px,calc(100% - 32px));margin:72px auto}
+header{margin-bottom:36px}h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.04em;margin:0 0 8px}p{margin:0;color:var(--muted)}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.projects{display:grid;gap:12px}
+a.project{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.project:hover{border-color:var(--accent);transform:translateY(-2px)}h2{font-size:18px;margin:0 0 4px}small{color:var(--muted)}.arrow{color:var(--accent);font-size:22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px}footer a{color:var(--accent);text-decoration:none}
+@media(max-width:520px){main{margin:42px auto}a.project{padding:18px}.arrow{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main>
+<header><div class="label">Личная страница</div><h1><span style="color:var(--accent)">@burgeeeer</span></h1><p>Мои проекты</p></header>
+<div class="label">Проекты</div>
+<section class="projects" aria-label="Проекты">
+<a class="project" href="https://burgeeeer.github.io/chess-review/" target="_blank" rel="noopener"><div><h2>Chess Review</h2><small>Шахматный анализ и инструменты</small></div><span class="arrow">↗</span></a>
+<a class="project" href="https://burgeeeer.github.io/Hearts-of-iron-IV-mod-generator/" target="_blank" rel="noopener"><div><h2>Hearts of Iron IV Mod Generator</h2><small>Генератор для создания модов HOI4</small></div><span class="arrow">↗</span></a>
+</section>
+<footer>GitHub: <a href="https://github.com/burgeeeer" target="_blank" rel="noopener">@burgeeeer</a></footer>
+</main></body></html>
