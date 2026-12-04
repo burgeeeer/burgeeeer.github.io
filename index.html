@@ -1,30 +1,91 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>burgeeeer — проекты</title>
-<meta name="description" content="Проекты Eldar на GitHub Pages">
-<style>
-:root{color-scheme:dark;--bg:#101311;--panel:#171c18;--line:#29332b;--text:#edf2ed;--muted:#9ba79d;--accent:#a8e6a1}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{width:min(760px,calc(100% - 32px));margin:72px auto}
-header{margin-bottom:36px}h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.04em;margin:0 0 8px}p{margin:0;color:var(--muted)}
-.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
-.projects{display:grid;gap:12px}
-a.project{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--panel);text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
-a.project:hover{border-color:var(--accent);transform:translateY(-2px)}h2{font-size:18px;margin:0 0 4px}small{color:var(--muted)}.arrow{color:var(--accent);font-size:22px}
-footer{margin-top:32px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px}footer a{color:var(--accent);text-decoration:none}
-@media(max-width:520px){main{margin:42px auto}a.project{padding:18px}.arrow{font-size:18px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101311">
+  <title>Проекты @burgeeeer</title>
+  <meta name="description" content="Проекты @burgeeeer: разбор шахматных партий в Chess Review, генератор модов Hearts of Iron IV и расширение для доступа к Chess.com.">
+  <meta property="og:title" content="Проекты @burgeeeer">
+  <meta property="og:description" content="Шахматы, моды и инструменты для браузера. Открывайте и пробуйте.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://burgeeeer.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
-<body><main>
-<header><div class="label">Личная страница</div><h1><span style="color:var(--accent)">@burgeeeer</span></h1><p>Мои проекты</p></header>
-<div class="label">Проекты</div>
-<section class="projects" aria-label="Проекты">
-<a class="project" href="https://burgeeeer.github.io/chess-review/" target="_blank" rel="noopener"><div><h2>Chess Review</h2><small>Шахматный анализ и инструменты</small></div><span class="arrow">↗</span></a>
-<a class="project" href="https://burgeeeer.github.io/Hearts-of-iron-IV-mod-generator/" target="_blank" rel="noopener"><div><h2>Hearts of Iron IV Mod Generator</h2><small>Генератор для создания модов HOI4</small></div><span class="arrow">↗</span></a>
-</section>
-<footer>GitHub: <a href="https://github.com/burgeeeer" target="_blank" rel="noopener">@burgeeeer</a></footer>
-</main></body></html>
+<body>
+  <a class="skip" href="#projects">Перейти к проектам</a>
+  <header class="top frame">
+    <a href="./" class="name">@burgeeeer</a>
+    <nav aria-label="Основная навигация">
+      <a href="#projects">Проекты</a>
+      <a href="https://github.com/burgeeeer" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <button class="lang-button" type="button" aria-label="Switch to English">EN</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero frame" aria-labelledby="title">
+      <h1 id="title"><span class="mask"><span>Мои</span></span><span class="mask"><span>проекты.</span></span></h1>
+      <div class="hero-bottom">
+        <p class="reveal">Шахматный анализ, моды для HOI4<br class="desktop-break"> и расширение для браузера.<br>Проекты @burgeeeer на GitHub.</p>
+        <a class="button reveal" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="projects" class="work frame" aria-labelledby="work-title">
+      <div class="work-head">
+        <h2 id="work-title" class="reveal">Можно открыть<br>и попробовать</h2>
+        <div class="filters reveal" role="group" aria-label="Фильтр проектов" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="chess" aria-pressed="false">Шахматы</button>
+          <button type="button" data-filter="mods" aria-pressed="false">Моды</button>
+        </div>
+      </div>
+      <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+      <article class="project chess" data-category="chess" aria-labelledby="chess-title">
+        <div class="project-copy">
+          <h3 id="chess-title" class="reveal">Chess Review</h3>
+          <p class="reveal">Разбор завершённых партий на Stockfish 19. Найдите партию по нику на Chess.com или Lichess — или загрузите свой PGN.</p>
+          <a class="text-link reveal" href="https://burgeeeer.github.io/chess-review/" target="_blank" rel="noopener noreferrer">Открыть анализ <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="chess-shots reveal">
+          <a class="shot-link" href="https://burgeeeer.github.io/chess-review/" target="_blank" rel="noopener noreferrer" aria-label="Открыть Chess Review">
+            <img src="assets/chess-review.webp" width="1440" height="1000" alt="Chess Review: шахматная доска и панель разбора партии" loading="lazy">
+          </a>
+          <img class="detail" src="assets/chess-review-detail.webp" width="1440" height="1000" alt="Chess Review: импорт партии и описание возможностей анализа" loading="lazy">
+        </div>
+      </article>
+      <article class="project mods" data-category="mods" aria-labelledby="mods-title">
+        <div class="project-copy">
+          <h3 id="mods-title" class="reveal">Моды для HOI4</h3>
+          <p class="reveal">Hearts of Iron IV Mod Generator. Создавайте моды для своей стратегии в браузере.</p>
+          <a class="text-link reveal" href="https://burgeeeer.github.io/Hearts-of-iron-IV-mod-generator/" target="_blank" rel="noopener noreferrer">Открыть генератор <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="shot-link reveal" href="https://burgeeeer.github.io/Hearts-of-iron-IV-mod-generator/" target="_blank" rel="noopener noreferrer" aria-label="Открыть Hearts of Iron IV Mod Generator">
+          <img src="assets/hoi4-generator.webp" width="1440" height="1000" alt="Интерфейс генератора модов Hearts of Iron IV" loading="lazy">
+        </a>
+      </article>
+      <article class="project extension" data-category="chess" aria-labelledby="extension-title">
+        <div class="project-copy">
+          <h3 id="extension-title" class="reveal">Chess.com<br>без ВПН</h3>
+          <p class="reveal">Расширение для Chrome и совместимых браузеров: доступ к Chess.com и локальный разбор завершённых партий на Stockfish 19.</p>
+          <a class="text-link reveal" href="https://github.com/burgeeeer/chess-rf-extension" target="_blank" rel="noopener noreferrer">Скачать и установить <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="extension-shot reveal">
+          <img src="assets/chess-extension.webp" width="400" height="730" alt="Меню расширения Chess.com без ВПН: включение доступа и проверка соединения" loading="lazy">
+          <figcaption>Выборочный доступ к Chess.com.<br>Остальные сайты идут напрямую.</figcaption>
+        </figure>
+      </article>
+    </section>
+  </main>
+  <footer class="footer frame">
+    <div class="footer-top">
+      <p class="reveal">@burgeeeer<br>Шахматы, моды и браузерные инструменты.</p>
+      <a class="text-link reveal" href="https://github.com/burgeeeer" target="_blank" rel="noopener noreferrer">Исходники на GitHub <span aria-hidden="true">↗</span></a>
+      <a class="reveal" href="#title">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+    <p class="wordmark" aria-label="burgeeeer">burgeeeer</p>
+    <p class="footnote">Скриншоты — интерфейсы проектов. Все инструменты открываются по своим ссылкам.</p>
+  </footer>
+</body>
+</html>
